@@ -1,0 +1,135 @@
+{
+  "source": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data",
+  "revision": "af6abf468a772cc055bec88c52e4d6f51b7c37e3",
+  "datasets": {
+    "cora": {
+      "dataset": "cora",
+      "nodes": 2708,
+      "undirected_edges": 5278,
+      "features": 1433,
+      "classes": 7,
+      "isolated_nodes": 0,
+      "zero_feature_rows": 0,
+      "unlabeled_nodes": 0,
+      "splits": {
+        "train": {
+          "size": 140,
+          "class_counts": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "validation": {
+          "size": 500,
+          "class_counts": [
+            61,
+            36,
+            78,
+            158,
+            81,
+            57,
+            29
+          ]
+        },
+        "test": {
+          "size": 1000,
+          "class_counts": [
+            130,
+            91,
+            144,
+            319,
+            149,
+            103,
+            64
+          ]
+        }
+      }
+    },
+    "citeseer": {
+      "dataset": "citeseer",
+      "nodes": 3327,
+      "undirected_edges": 4552,
+      "features": 3703,
+      "classes": 6,
+      "isolated_nodes": 48,
+      "zero_feature_rows": 15,
+      "unlabeled_nodes": 15,
+      "splits": {
+        "train": {
+          "size": 120,
+          "class_counts": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "validation": {
+          "size": 500,
+          "class_counts": [
+            29,
+            86,
+            116,
+            106,
+            94,
+            69
+          ]
+        },
+        "test": {
+          "size": 1000,
+          "class_counts": [
+            77,
+            182,
+            181,
+            231,
+            169,
+            160
+          ]
+        }
+      }
+    },
+    "pubmed": {
+      "dataset": "pubmed",
+      "nodes": 19717,
+      "undirected_edges": 44324,
+      "features": 500,
+      "classes": 3,
+      "isolated_nodes": 0,
+      "zero_feature_rows": 0,
+      "unlabeled_nodes": 0,
+      "splits": {
+        "train": {
+          "size": 60,
+          "class_counts": [
+            20,
+            20,
+            20
+          ]
+        },
+        "validation": {
+          "size": 500,
+          "class_counts": [
+            98,
+            194,
+            208
+          ]
+        },
+        "test": {
+          "size": 1000,
+          "class_counts": [
+            180,
+            413,
+            407
+          ]
+        }
+      }
+    }
+  }
+}

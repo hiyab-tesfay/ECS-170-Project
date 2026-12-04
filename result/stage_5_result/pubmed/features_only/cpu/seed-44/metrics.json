@@ -1,0 +1,43 @@
+{
+  "dataset": "pubmed",
+  "variant": "features_only",
+  "config": {
+    "epochs": 200,
+    "hidden_features": 16,
+    "dropout": 0.5,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "seed": 44
+  },
+  "selected_epoch": 169,
+  "validation_loss": 0.7018620371818542,
+  "validation_accuracy": 0.7200000286102295,
+  "training_seconds": 11.67205733305309,
+  "device": "cpu",
+  "torch_version": "2.2.2",
+  "platform": "macOS-14.8.9-arm64-arm-64bit",
+  "cpu_threads": 2,
+  "test_nodes": 1000,
+  "test_correct": 719,
+  "test_accuracy": 0.719,
+  "test_macro_precision": 0.7075423686572968,
+  "test_macro_recall": 0.7401721554263928,
+  "test_macro_f1": 0.7158226084515045,
+  "test_confusion_matrix": [
+    [
+      150,
+      7,
+      23
+    ],
+    [
+      58,
+      304,
+      51
+    ],
+    [
+      40,
+      102,
+      265
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "dataset": "citeseer",
+  "variant": "gcn",
+  "config": {
+    "epochs": 200,
+    "hidden_features": 16,
+    "dropout": 0.5,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "seed": 43
+  },
+  "selected_epoch": 200,
+  "validation_loss": 1.0491262674331665,
+  "validation_accuracy": 0.7120000123977661,
+  "training_seconds": 13.861418709042482,
+  "device": "cpu",
+  "torch_version": "2.2.2",
+  "platform": "macOS-14.8.9-arm64-arm-64bit",
+  "cpu_threads": 2,
+  "test_nodes": 1000,
+  "test_correct": 708,
+  "test_accuracy": 0.708,
+  "test_macro_precision": 0.6851940161832503,
+  "test_macro_recall": 0.6881896014572385,
+  "test_macro_f1": 0.6813371645078381,
+  "test_confusion_matrix": [
+    [
+      37,
+      13,
+      5,
+      4,
+      7,
+      11
+    ],
+    [
+      46,
+      103,
+      10,
+      5,
+      10,
+      8
+    ],
+    [
+      4,
+      24,
+      128,
+      16,
+      5,
+      4
+    ],
+    [
+      22,
+      12,
+      13,
+      170,
+      8,
+      6
+    ],
+    [
+      8,
+      3,
+      2,
+      2,
+      144,
+      10
+    ],
+    [
+      10,
+      1,
+      8,
+      8,
+      7,
+      126
+    ]
+  ]
+}

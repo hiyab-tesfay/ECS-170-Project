@@ -1,0 +1,91 @@
+{
+  "dataset": "cora",
+  "variant": "gcn",
+  "config": {
+    "epochs": 200,
+    "hidden_features": 16,
+    "dropout": 0.5,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "seed": 44
+  },
+  "selected_epoch": 198,
+  "validation_loss": 0.8439769148826599,
+  "validation_accuracy": 0.7799999713897705,
+  "training_seconds": 4.5319660840323195,
+  "device": "cpu",
+  "torch_version": "2.2.2",
+  "platform": "macOS-14.8.9-arm64-arm-64bit",
+  "cpu_threads": 2,
+  "test_nodes": 1000,
+  "test_correct": 796,
+  "test_accuracy": 0.796,
+  "test_macro_precision": 0.7756996551136887,
+  "test_macro_recall": 0.8063597098606939,
+  "test_macro_f1": 0.7858884050968953,
+  "test_confusion_matrix": [
+    [
+      101,
+      4,
+      1,
+      5,
+      8,
+      1,
+      10
+    ],
+    [
+      4,
+      79,
+      4,
+      2,
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      12,
+      123,
+      5,
+      0,
+      0,
+      2
+    ],
+    [
+      18,
+      7,
+      3,
+      239,
+      39,
+      6,
+      7
+    ],
+    [
+      13,
+      1,
+      0,
+      5,
+      124,
+      5,
+      1
+    ],
+    [
+      10,
+      2,
+      4,
+      0,
+      0,
+      79,
+      8
+    ],
+    [
+      8,
+      2,
+      0,
+      1,
+      0,
+      2,
+      51
+    ]
+  ]
+}

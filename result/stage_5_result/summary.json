@@ -1,0 +1,127 @@
+{
+  "cpu_seeds": [
+    42,
+    43,
+    44
+  ],
+  "mps_seed": 42,
+  "datasets": {
+    "cora": {
+      "gcn": {
+        "test_accuracy": {
+          "mean": 0.8086666666666666,
+          "sample_sd": 0.012055427546683374
+        },
+        "test_macro_f1": {
+          "mean": 0.797619368475268,
+          "sample_sd": 0.011243425684970231
+        },
+        "selected_epochs": [
+          200,
+          200,
+          198
+        ]
+      },
+      "features_only": {
+        "test_accuracy": {
+          "mean": 0.5736666666666667,
+          "sample_sd": 0.0240069434400411
+        },
+        "test_macro_f1": {
+          "mean": 0.5582434473751658,
+          "sample_sd": 0.017887535880158
+        },
+        "selected_epochs": [
+          200,
+          195,
+          200
+        ]
+      },
+      "device_comparison": {
+        "cpu_seconds": 4.551891000010073,
+        "mps_seconds": 5.385573291918263,
+        "cpu_over_mps": 0.845200826965026,
+        "cpu_accuracy": 0.81,
+        "mps_accuracy": 0.816
+      }
+    },
+    "citeseer": {
+      "gcn": {
+        "test_accuracy": {
+          "mean": 0.7046666666666667,
+          "sample_sd": 0.0030550504633038962
+        },
+        "test_macro_f1": {
+          "mean": 0.6777376592611788,
+          "sample_sd": 0.00312677055776531
+        },
+        "selected_epochs": [
+          200,
+          200,
+          200
+        ]
+      },
+      "features_only": {
+        "test_accuracy": {
+          "mean": 0.546,
+          "sample_sd": 0.009539392014169465
+        },
+        "test_macro_f1": {
+          "mean": 0.5286981252975423,
+          "sample_sd": 0.015496882986222536
+        },
+        "selected_epochs": [
+          189,
+          200,
+          200
+        ]
+      },
+      "device_comparison": {
+        "cpu_seconds": 13.862195000052452,
+        "mps_seconds": 4.042930332943797,
+        "cpu_over_mps": 3.428749411558351,
+        "cpu_accuracy": 0.702,
+        "mps_accuracy": 0.711
+      }
+    },
+    "pubmed": {
+      "gcn": {
+        "test_accuracy": {
+          "mean": 0.7946666666666667,
+          "sample_sd": 0.0015275252316519481
+        },
+        "test_macro_f1": {
+          "mean": 0.7900212779859312,
+          "sample_sd": 0.0015840763904140824
+        },
+        "selected_epochs": [
+          189,
+          200,
+          168
+        ]
+      },
+      "features_only": {
+        "test_accuracy": {
+          "mean": 0.7176666666666667,
+          "sample_sd": 0.007094598884597594
+        },
+        "test_macro_f1": {
+          "mean": 0.7140818735453226,
+          "sample_sd": 0.008683186946591525
+        },
+        "selected_epochs": [
+          184,
+          182,
+          169
+        ]
+      },
+      "device_comparison": {
+        "cpu_seconds": 12.985805250005797,
+        "mps_seconds": 6.218966333079152,
+        "cpu_over_mps": 2.088097049333314,
+        "cpu_accuracy": 0.796,
+        "mps_accuracy": 0.798
+      }
+    }
+  }
+}

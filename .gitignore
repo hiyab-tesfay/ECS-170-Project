@@ -8,6 +8,8 @@ stage_3_data/CIFAR
 result/stage_3_result/checkpoints/
 result/stage_3_result/**/*.pt
 stage_4_data/
+stage_5_data/
+result/stage_5_result/**/*.pt
 result/stage_4_result/cache/
 result/stage_4_result/**/best.pt
 result/stage_4_result/**/last.pt
